@@ -28,6 +28,10 @@ Objective: Calculate average network Influence score for each gene in the networ
 
 
 Step 4: Greedy Network Construction
+
+
+<img width="100" alt="RWR_eq" src="https://github.com/user-attachments/assets/8db7f3eb-b9df-4f00-b007-9964bb74adc7">
+
                    
 
 

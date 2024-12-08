@@ -26,7 +26,8 @@ Step 4: Define Scoring function
 
 Objective: To define score function that would combine both DE and Network Influence score for each genes
 
-S(g_(i ))=∝D_i+(1-∝)N_i
+<img width="215" alt="image" src="https://github.com/user-attachments/assets/ba82065d-5672-4641-a7fa-1e7357c4f3f6">
+
 
 
 

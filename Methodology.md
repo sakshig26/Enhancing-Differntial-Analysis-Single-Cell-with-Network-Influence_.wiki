@@ -22,15 +22,17 @@ Objective: Calculate average network Influence score for each gene in the networ
 1. Construct knowledge graph from protein-protein interaction network by imposing single cell data onto it.
 2. Run Random walk with restart RWR with each gene as seed and obtain a score to see how it influence other genes in the network.
 
-                 <img width="82" alt="image" src="https://github.com/user-attachments/assets/204706b3-74ed-40a0-988a-7f07e1ac978f">
+Step 4: Define Scoring function
+
+Objective: To define score function that would combine both DE and Network Influence score for each genes
+
+<img width="124" alt="image" src="https://github.com/user-attachments/assets/598a2afa-2ce4-45c6-9e38-edfdf30116da">
 
 
-Step 4: Greedy Network Construction
 
 
-<img width="100" alt="RWR_eq" src="https://github.com/user-attachments/assets/8db7f3eb-b9df-4f00-b007-9964bb74adc7">
 
-                   
+                 
 
 
 

@@ -5,8 +5,10 @@ Objective: Identify set of top genes based on Differential Expression (DE)
 1. Take Single Cell Data (human) and perform DE to find out DE p-values and log fold change values of genes.
 2. P-values are further used to evaluate adjusted p-values by multiple test correction method (Benjamini-Hochberg)
 3. DE score is obtained:
+             
+<img width="102" alt="de_eqn" src="https://github.com/user-attachments/assets/d2378e5b-fc93-477c-b3fc-58b128655304">
 
-             <img width="92" alt="image" src="https://github.com/user-attachments/assets/444228b6-b7f6-47fe-a78d-d82599819316">
+
              
 Step 2: **Based upon threshold of adjusted p-value, genes are selected for further study**
           

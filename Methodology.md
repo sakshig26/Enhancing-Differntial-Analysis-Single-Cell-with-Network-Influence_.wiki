@@ -11,6 +11,13 @@ Step 2: Based upon threshold of adjusted p-value, genes are selected for further
 
 Step 3: Compute Network Influence Score
 
-Objective: 
+Objective: Calculate average network Influence score for each gene in the network.
+
+1. Construct knowledge graph from protein-protein interaction network by imposing single cell data onto it.
+2. Run Random walk with restart RWR with each gene as seed and obtain a score to see how it influence other genes in the network.
+
+Step 4:
+
+
 
 

@@ -6,9 +6,11 @@ Objective: Identify set of top genes based on Differential Expression (DE)
 2. P-values are further used to evaluate adjusted p-values by multiple test correction method (Benjamini-Hochberg)
 3. DE score is obtained:
 
+<img width="84" alt="image" src="https://github.com/user-attachments/assets/947d1764-0cf3-4f3e-ac25-56e68b6a09f6">
+
 
 Step 2: **Based upon threshold of adjusted p-value, genes are selected for further study**
-        D_█(=@i) log⁡(P_adj (g_(i ) )
+          
 
 Step 3: **Compute Network Influence Score**
 
@@ -16,6 +18,9 @@ Objective: Calculate average network Influence score for each gene in the networ
 
 1. Construct knowledge graph from protein-protein interaction network by imposing single cell data onto it.
 2. Run Random walk with restart RWR with each gene as seed and obtain a score to see how it influence other genes in the network.
+
+<img width="82" alt="image" src="https://github.com/user-attachments/assets/204706b3-74ed-40a0-988a-7f07e1ac978f">
+
 
 Step 4: Greedy Network Construction
 

@@ -6,8 +6,7 @@ Objective: Identify set of top genes based on Differential Expression (DE)
 2. P-values are further used to evaluate adjusted p-values by multiple test correction method (Benjamini-Hochberg)
 3. DE score is obtained:
 
-                  <img width="84" alt="image" src="https://github.com/user-attachments/assets/947d1764-0cf3-4f3e-ac25-56e68b6a09f6">
-
+                 <img width="84" alt="image" src="https://github.com/user-attachments/assets/947d1764-0cf3-4f3e-ac25-56e68b6a09f6">
 
 Step 2: **Based upon threshold of adjusted p-value, genes are selected for further study**
           

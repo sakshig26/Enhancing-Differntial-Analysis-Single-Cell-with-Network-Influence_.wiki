@@ -6,15 +6,15 @@ Objective: Identify set of top genes based on Differential Expression (DE)
 2. P-values are further used to evaluate adjusted p-values by multiple test correction method (Benjamini-Hochberg)
 3. DE score is obtained:
 
-                 
-                   <img width="96" alt="image" src="https://github.com/user-attachments/assets/49b68cf7-0317-4382-9900-d385fac6f6cb">
-
-        
+             <img width="92" alt="image" src="https://github.com/user-attachments/assets/444228b6-b7f6-47fe-a78d-d82599819316">
              
 Step 2: **Based upon threshold of adjusted p-value, genes are selected for further study**
           
 
 Step 3: **Compute Network Influence Score**
+            
+             <img width="98" alt="image" src="https://github.com/user-attachments/assets/1c69c0fb-c5e2-47ed-b038-0d9654a6195e">
+
 
 Objective: Calculate average network Influence score for each gene in the network.
 

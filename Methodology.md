@@ -6,19 +6,17 @@ Objective: Identify set of top genes based on Differential Expression (DE)
 2. P-values are further used to evaluate adjusted p-values by multiple test correction method (Benjamini-Hochberg)
 3. DE score is obtained:
              
-            <img width="102" alt="de_eqn" src="https://github.com/user-attachments/assets/d2378e5b-fc93-477c-b3fc-58b128655304">
-
+           
+<img width="102" alt="de_eqn" src="https://github.com/user-attachments/assets/1f9bdf5c-b7c8-4868-8988-27ba1ba39604">
 
              
 Step 2: **Based upon threshold of adjusted p-value, genes are selected for further study**
           
 
 Step 3: **Compute Network Influence Score**
-            
-             
-            <img width="100" alt="RWR_eq" src="https://github.com/user-attachments/assets/3746562c-c2e8-4650-82f7-68496748f4fc">
 
-
+<img width="100" alt="RWR_eq" src="https://github.com/user-attachments/assets/abbbbba2-fc12-4498-9a68-6a12547025a3">
+          
 Objective: Calculate average network Influence score for each gene in the network.
 
 1. Construct knowledge graph from protein-protein interaction network by imposing single cell data onto it.

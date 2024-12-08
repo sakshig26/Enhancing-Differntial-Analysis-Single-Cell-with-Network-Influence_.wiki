@@ -8,7 +8,7 @@ Objective: Identify set of top genes based on Differential Expression (DE)
 
 
 Step 2: **Based upon threshold of adjusted p-value, genes are selected for further study**
-         D_█(=@i) log⁡(P_adj (g_(i ) ))
+        D_█(=@i) log⁡(P_adj (g_(i ) )
 
 Step 3: **Compute Network Influence Score**
 
